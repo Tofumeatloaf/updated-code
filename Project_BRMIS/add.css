@@ -1,0 +1,32 @@
+/* ...existing code... */
+.center-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.button-group {
+    display: flex;
+    gap: 40px; /* Increased gap for more separation */
+    justify-content: center;
+}
+
+.action-btn {
+    padding: 20px 48px; /* Increased padding for bigger buttons */
+    font-size: 1.3rem;  /* Larger font size */
+    border: none;
+    border-radius: 10px; /* Slightly more rounded */
+    background: #e63946;
+    color: #fff;
+    cursor: pointer;
+    font-weight: 700;
+    transition: background 0.2s, transform 0.2s;
+    box-shadow: 0 2px 8px rgba(230,57,70,0.08);
+    margin: 0 8px; /* Extra margin for separation if needed */
+}
+
+.action-btn:hover {
+    background: #c82333;
+    transform: translateY(-2px) scale(1.05);
+}

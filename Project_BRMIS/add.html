@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Optionally link add.css for styling -->
+    <link rel="stylesheet" href="add.css">
+</head>
+<body>
+    <div class="center-wrapper">
+        <div class="button-group">
+            <button id="btnCollected" class="action-btn">Collected</button>
+            <button id="btnDonors" class="action-btn">Donors</button>
+            <button id="btnDistributed" class="action-btn">Distributed</button>
+        </div>
+    </div>
+    <script>
+        document.getElementById('btnCollected').onclick = function() {
+            window.location.href = 'collected.html';
+        };
+        document.getElementById('btnDonors').onclick = function() {
+            window.location.href = 'donor.html';
+        };
+        document.getElementById('btnDistributed').onclick = function() {
+            window.location.href = 'distributed.html';
+        };
+    </script>
+</body>
+</html>
